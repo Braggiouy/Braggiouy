@@ -21,7 +21,8 @@ I'm Bruno, a Frontend & SmartTV Engineer from Uruguay 🇺🇾 crafting modern O
 ### 🚀 Featured Projects
 
 - 📺 **[CTV Bridge](https://github.com/Braggiouy/ctv-bridge)**: open-source desktop tool to build, deploy and debug Tizen, webOS and Android TV apps on real TVs. Live reload, remote control and console streaming. Electron, React, TypeScript.
-- 🕹️ **[TV Nav Portfolio](https://github.com/Braggiouy/tv-nav-folio)**: my portfolio at [braggio.dev](https://braggio.dev), navigable like a Smart TV app with the arrow keys.
+- 📟 **[Afterdeck](https://github.com/Braggiouy/afterdeck)**: turns an old iPad, even one stuck on iOS 9, into a desk dashboard and control deck for the Mac. Meetings, music, calendar, live video streams and Mac controls, with no dependencies. ES5 and the Python standard library.
+- 🕹️ **[TV Nav Portfolio](https://braggio.dev)**: my portfolio, navigable like a Smart TV app with the arrow keys.
 - 🔍 **[follow-check](https://github.com/Braggiouy/follow-check)**: see who doesn't follow you back on Instagram, privately, from your own data export. Nothing leaves your device. [Try it](https://follow-check.pages.dev).
 
 ---
