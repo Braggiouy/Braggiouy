@@ -27,6 +27,21 @@ I'm Bruno, a Frontend & SmartTV Engineer from Uruguay 🇺🇾 crafting modern O
 
 ---
 
+### 🌐 Websites & Apps I've Built
+
+Real products for real businesses, designed and built end to end.
+
+- 🔋 **[Ticelux S.A.](https://ticelux.com)**: storefront for a Uruguayan importer of batteries, Parker pens and corporate gifts. A static Astro site over a headless WooCommerce back office:
+  - the site rebuilds itself when the catalogue changes;
+  - product pages show live stock;
+  - a corporate gift designer previews the customer's logo on the product;
+  - visit stats without cookies, and light and dark themes.
+- 🏟️ **Kluberia**: club and member association management app. Covers members, products and stock, and an activity log. Data is kept apart for each club with Postgres row-level security. Supports three languages and four currencies. React, TypeScript, Zustand and Supabase. *Private beta.*
+- 🌍 **Kluberia landing**: the marketing site for Kluberia, in Spanish, English and German, with pricing and a language switcher. React, Vite and Tailwind. *Launching soon.*
+<!-- Next: La Tintorería de Luci, a landing page for a dry cleaner. Add it here once it's live. -->
+
+---
+
 ### 🤝 Connect With Me
 
 <p align="center">
