@@ -36,8 +36,7 @@ Real products for real businesses, designed and built end to end.
   - product pages show live stock;
   - a corporate gift designer previews the customer's logo on the product;
   - visit stats without cookies, and light and dark themes.
-- 🏟️ **Kluberia**: club and member association management app. Covers members, products and stock, and an activity log. Data is kept apart for each club with Postgres row-level security. Supports three languages and four currencies. React, TypeScript, Zustand and Supabase. *Private beta.*
-- 🌍 **Kluberia landing**: the marketing site for Kluberia, in Spanish, English and German, with pricing and a language switcher. React, Vite and Tailwind. *Launching soon.*
+- 🏟️ **[oviQ](https://oviq.app)**: club and member association management app. Covers members, door check-in, sales against balance, products and stock, accounting and an activity log. Each club's data is kept apart, and the club comes only from the signed-in account. Supports three languages and four currencies. React, TypeScript and Zustand on an AWS backend. *Private beta.*
 <!-- Next: La Tintorería de Luci, a landing page for a dry cleaner. Add it here once it's live. -->
 
 ---
