@@ -32,8 +32,11 @@ From Uruguay 🇺🇾, living in the Canary Islands 🌴. By day I build streami
 
 ### Experience
 
-**Norigin Media** 🇳🇴 · 2023–now · Smart TV apps for TV 2, RiksTV, Strim and TV4 on Tizen, webOS and TitanOS<br />
-**2Coders Studio** 🇮🇨 · 2021–2023 · Sports streaming on Samsung and LG TVs: Sportsnet+, ITVX, TOD
+| Period | Company | Role | Stack |
+|--------|---------|------|-------|
+| **2023–now** | Norigin Media 🇳🇴 | Web, Mobile & Smart TV Developer | Tizen, webOS, TitanOS, React, TypeScript, React Native |
+| **2021–2023** | 2Coders Studio 🇮🇨 | Web & Smart TV Developer | Tizen, webOS, React, TypeScript, Redux |
+| **2011–2021** | Ticelux S.A. 🇺🇾 | General Sales Manager & Web Developer | WordPress, WooCommerce, hosting, email and domains |
 
 ### Stack
 
