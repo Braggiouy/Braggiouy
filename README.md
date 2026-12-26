@@ -41,10 +41,19 @@ From Uruguay 🇺🇾, living in the Canary Islands 🌴. By day I build streami
 ### Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Castro%2Ctailwind%2Cvite%2Cnodejs%2Cpython%2Cfastapi%2Caws%2Cterraform%2Celectron%2Cgit%2Cgithubactions&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,nodejs,python,fastapi,aws,terraform,electron,git,githubactions&theme=light" alt="TypeScript, React, Astro, Tailwind, Vite, Node.js, Python, FastAPI, AWS, Terraform, Electron, Git, GitHub Actions" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><img src="https://skillicons.dev/icons?i=ts&theme=light" width="40" alt="TypeScript" title="TypeScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><img src="https://skillicons.dev/icons?i=react&theme=light" width="40" alt="React" title="React" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro&theme=dark" /><img src="https://skillicons.dev/icons?i=astro&theme=light" width="40" alt="Astro" title="Astro" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=tailwind&theme=light" width="40" alt="Tailwind CSS" title="Tailwind CSS" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vite&theme=dark" /><img src="https://skillicons.dev/icons?i=vite&theme=light" width="40" alt="Vite" title="Vite" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="40" alt="Node.js" title="Node.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark" /><img src="https://skillicons.dev/icons?i=python&theme=light" width="40" alt="Python" title="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&theme=dark" /><img src="https://skillicons.dev/icons?i=fastapi&theme=light" width="40" alt="FastAPI" title="FastAPI" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><img src="https://skillicons.dev/icons?i=aws&theme=light" width="40" alt="AWS" title="AWS" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=terraform&theme=dark" /><img src="https://skillicons.dev/icons?i=terraform&theme=light" width="40" alt="Terraform" title="Terraform" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=electron&theme=dark" /><img src="https://skillicons.dev/icons?i=electron&theme=light" width="40" alt="Electron" title="Electron" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><img src="https://skillicons.dev/icons?i=git&theme=light" width="40" alt="Git" title="Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark" /><img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="40" alt="GitHub Actions" title="GitHub Actions" /></picture>
 </p>
 
 <p align="center"><strong>TV & streaming:</strong> Tizen · webOS · Android TV · TitanOS · Shaka Player · dash.js · hls.js · Widevine DRM</p>
