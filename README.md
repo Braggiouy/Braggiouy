@@ -20,6 +20,7 @@ From Uruguay 🇺🇾, living in the Canary Islands 🌴. By day I build streami
 
 - 📺 **[CTV Bridge](https://github.com/Braggiouy/ctv-bridge)**: build, deploy and debug Tizen, webOS and Android TV apps on real TVs. Electron, React.
 - 📟 **[Afterdeck](https://github.com/Braggiouy/afterdeck)**: turns an old iPad, even one on iOS 9, into a desk dashboard for the Mac.
+- 🃏 **[Truco TV](https://github.com/Braggiouy/truco-tv)**: the card game of Uruguay and Argentina, with the table on the TV and your cards on your phone. React, Cloudflare Workers. [Play it](https://truco-tv.bruno-aggierni.workers.dev/solo).
 - 🧭 **[Norigin Spatial Navigation](https://github.com/NoriginMedia/Norigin-Spatial-Navigation)**: contributor to the TV remote navigation library for React.
 
 ### Products
