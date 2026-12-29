@@ -36,6 +36,7 @@ From Uruguay 🇺🇾, living in the Canary Islands 🌴. By day I build streami
 | Period | Company | Role | Stack |
 |--------|---------|------|-------|
 | **2023–now** | Norigin Media 🇳🇴 | Web, Mobile & Smart TV Developer | Tizen, webOS, TitanOS, React, TypeScript, React Native |
+| **2025–now** | oviQ | Co-founder & Full-stack Developer | React, FastAPI, AWS Lambda, DynamoDB, Terraform |
 | **2021–2023** | 2Coders Studio 🇮🇨 | Web & Smart TV Developer | Tizen, webOS, React, TypeScript, Redux |
 | **2011–2021** | Ticelux S.A. 🇺🇾 | General Sales Manager & Web Developer | WordPress, WooCommerce, hosting, email and domains |
 
@@ -60,3 +61,7 @@ From Uruguay 🇺🇾, living in the Canary Islands 🌴. By day I build streami
 <p align="center"><strong>TV & streaming:</strong> Tizen · webOS · Android TV · TitanOS · Shaka Player · dash.js · hls.js · Widevine DRM</p>
 
 <p align="center">🗣️ Spanish · English · Portuguese · French</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Braggiouy&label=Profile%20views&style=flat-square&color=f04242" alt="Profile views" />
+</p>
